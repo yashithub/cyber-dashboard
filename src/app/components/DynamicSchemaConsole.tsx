@@ -20,7 +20,7 @@ export function DynamicSchemaConsole() {
     let prevVersion: number | null = null;
 
     const fetchSchema = () => {
-      fetch(`${import.meta.env.VITE_API_URL}/api/nodes`)
+      fetch(`${import.meta.env.VITE_API_URL}/api/schema`)
         .then(res => res.json())
         .then(data => {
           setSchema(data);

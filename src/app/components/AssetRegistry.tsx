@@ -32,7 +32,7 @@ export function AssetRegistry() {
 
   // 🔗 Fetch real data
   useEffect(() => {
-    fetch(`${import.meta.env.VITE_API_URL}/api/nodes`)
+    fetch(`${import.meta.env.VITE_API_URL}/api/assets`)
       .then(res => res.json())
       .then(setAssets)
       .catch(err => console.error(err));
